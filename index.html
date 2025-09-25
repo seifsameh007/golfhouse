@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf House - عقارات النخبة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="warm-glow"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <i class="fas fa-home"></i>
+                    <h1 class="hero-title" data-ar="Golf House" data-en="Golf House">Golf House</h1>
+                </div>
+                <div class="hero-subtitle">
+                    <span class="typing-text" data-ar="أبحث عن عقار مثالي" data-en="Looking for the perfect property">أبحث عن عقار مثالي</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us">
+            <div class="container">
+                <h2 class="section-title" data-ar="ليه تختارنا؟" data-en="Why Choose Us?">ليه تختارنا؟</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 data-ar="اسم موثوق مع علامة تدل على الثقة" data-en="Trusted Name with Trust Mark">اسم موثوق مع علامة تدل على الثقة</h3>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 data-ar="أسرع وقت في التنفيذ" data-en="Fastest Execution Time">أسرع وقت في التنفيذ</h3>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3 data-ar="تخليص الأوراق بدون مشاكل ما بعد البيع" data-en="Paperwork Without Post-Sale Issues">تخليص الأوراق بدون مشاكل ما بعد البيع</h3>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 data-ar="معاينة مجانية للوحدة قبل الشراء" data-en="Free Unit Preview Before Purchase">معاينة مجانية للوحدة قبل الشراء</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Units Suggestion Section -->
+        <section class="units-suggestion">
+            <div class="container">
+                <div class="suggestion-content">
+                    <h2 data-ar="حابب تتفرج على الوحدات؟" data-en="Want to See Our Units?">حابب تتفرج على الوحدات؟</h2>
+                    <p data-ar="اكتشف مجموعة واسعة من الوحدات المميزة" data-en="Discover our wide range of premium units">اكتشف مجموعة واسعة من الوحدات المميزة</p>
+                    <a href="units.html" class="btn-primary" data-ar="عرض الوحدات" data-en="View Units">عرض الوحدات</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الوحدة - Golf House</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Unit Details Header -->
+        <section class="unit-details-header">
+            <div class="container">
+                <div class="unit-header-content">
+                    <div class="unit-code">
+                        <span class="code-label" data-ar="كود الوحدة:" data-en="Unit Code:">كود الوحدة:</span>
+                        <span class="code-value" id="unit-code">GH-001</span>
+                    </div>
+                    <h1 class="unit-title" id="unit-title" data-ar="شقة 3 غرف - برج A" data-en="3 Bedroom Apartment - Tower A">شقة 3 غرف - برج A</h1>
+                    <p class="unit-location" id="unit-location" data-ar="مشاية - برجين العلمين" data-en="Walking - El Alamein Towers">مشاية - برجين العلمين</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section class="image-gallery-section">
+            <div class="container">
+                <div class="gallery-container">
+                    <div class="main-image-container">
+                        <img id="main-image" src="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+1" alt="Unit Image" class="main-image">
+                        <div class="image-overlay">
+                            <button class="gallery-btn prev-btn" id="prev-btn">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="gallery-btn next-btn" id="next-btn">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <button class="zoom-btn" id="zoom-btn">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="thumbnail-container">
+                        <div class="thumbnail active" data-image="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+1">
+                            <img src="https://via.placeholder.com/150x100/2a2a2a/ffd700?text=1" alt="Thumbnail 1">
+                        </div>
+                        <div class="thumbnail" data-image="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+2">
+                            <img src="https://via.placeholder.com/150x100/2a2a2a/ffd700?text=2" alt="Thumbnail 2">
+                        </div>
+                        <div class="thumbnail" data-image="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+3">
+                            <img src="https://via.placeholder.com/150x100/2a2a2a/ffd700?text=3" alt="Thumbnail 3">
+                        </div>
+                        <div class="thumbnail" data-image="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+4">
+                            <img src="https://via.placeholder.com/150x100/2a2a2a/ffd700?text=4" alt="Thumbnail 4">
+                        </div>
+                        <div class="thumbnail" data-image="https://via.placeholder.com/800x500/2a2a2a/ffd700?text=Unit+Image+5">
+                            <img src="https://via.placeholder.com/150x100/2a2a2a/ffd700?text=5" alt="Thumbnail 5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit Information Section -->
+        <section class="unit-info-section">
+            <div class="container">
+                <div class="unit-info-grid">
+                    <!-- Price Card -->
+                    <div class="info-card price-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="السعر" data-en="Price">السعر</h3>
+                            <p class="price-value" id="unit-price">3,500,000 ج.م</p>
+                        </div>
+                    </div>
+
+                    <!-- Finishing Type Card -->
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="نوع التشطيب" data-en="Finishing Type">نوع التشطيب</h3>
+                            <p id="finishing-type">سوبر لوكس</p>
+                        </div>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="الموقع" data-en="Location">الموقع</h3>
+                            <p id="location-type">مشاية</p>
+                        </div>
+                    </div>
+
+                    <!-- Features Card -->
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="الإضافات" data-en="Features">الإضافات</h3>
+                            <div class="features-list" id="features-list">
+                                <span class="feature-item">انترنت</span>
+                                <span class="feature-item">منظومة سمارت</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Parking Card -->
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="موقف خاص" data-en="Private Parking">موقف خاص</h3>
+                            <p>متوفر <i class="fas fa-check-circle" style="color: #00ff00;"></i></p>
+                        </div>
+                    </div>
+
+                    <!-- Area Card -->
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3 data-ar="المساحة" data-en="Area">المساحة</h3>
+                            <p id="unit-area">120 م²</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Action Buttons Section -->
+        <section class="action-buttons-section">
+            <div class="container">
+                <div class="action-buttons">
+                    <button class="btn-primary whatsapp-btn" id="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-ar="طلب معاينة" data-en="Request Viewing">طلب معاينة</span>
+                    </button>
+                    <button class="btn-secondary contact-btn" id="contact-btn">
+                        <i class="fas fa-phone"></i>
+                        <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Zoom Modal -->
+    <div id="zoom-modal" class="zoom-modal">
+        <div class="zoom-content">
+            <span class="close-zoom" id="close-zoom">&times;</span>
+            <img id="zoomed-image" src="" alt="Zoomed Image">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Unit data based on ID
+        const unitData = {
+            '1': {
+                code: 'GH-001',
+                title: { ar: 'شقة 3 غرف - برج A', en: '3 Bedroom Apartment - Tower A' },
+                location: { ar: 'مشاية - برجين العلمين', en: 'Walking - El Alamein Towers' },
+                price: '3,500,000 ج.م',
+                finishing: 'سوبر لوكس',
+                locationType: 'مشاية',
+                features: ['انترنت', 'منظومة سمارت'],
+                area: '120 م²'
+            },
+            '2': {
+                code: 'GH-002',
+                title: { ar: 'شقة 2 غرف - برج B', en: '2 Bedroom Apartment - Tower B' },
+                location: { ar: 'جاردنز - برجين العلمين', en: 'Gardens - El Alamein Towers' },
+                price: '2,800,000 ج.م',
+                finishing: 'لوكس',
+                locationType: 'جاردنز',
+                features: ['انترنت'],
+                area: '90 م²'
+            },
+            '3': {
+                code: 'GH-003',
+                title: { ar: 'بنتهاوس - برج A', en: 'Penthouse - Tower A' },
+                location: { ar: 'VIP - برجين العلمين', en: 'VIP - El Alamein Towers' },
+                price: '4,200,000 ج.م',
+                finishing: 'سوبر لوكس',
+                locationType: 'VIP',
+                features: ['منظومة سمارت'],
+                area: '180 م²'
+            },
+            '4': {
+                code: 'GH-004',
+                title: { ar: 'شقة 1 غرفة - برج B', en: '1 Bedroom Apartment - Tower B' },
+                location: { ar: 'داخلية - برجين العلمين', en: 'Internal - El Alamein Towers' },
+                price: '2,200,000 ج.م',
+                finishing: 'عادي',
+                locationType: 'داخلية',
+                features: [],
+                area: '60 م²'
+            },
+            '5': {
+                code: 'GH-005',
+                title: { ar: 'شقة 4 غرف - برج A', en: '4 Bedroom Apartment - Tower A' },
+                location: { ar: 'Walk - برجين العلمين', en: 'Walk - El Alamein Towers' },
+                price: '4,800,000 ج.م',
+                finishing: 'وزاري',
+                locationType: 'Walk',
+                features: ['انترنت', 'منظومة سمارت'],
+                area: '150 م²'
+            },
+            '6': {
+                code: 'GH-006',
+                title: { ar: 'استوديو - برج B', en: 'Studio - Tower B' },
+                location: { ar: 'Cruise - برجين العلمين', en: 'Cruise - El Alamein Towers' },
+                price: '1,900,000 ج.م',
+                finishing: 'محارة',
+                locationType: 'Cruise',
+                features: ['انترنت'],
+                area: '45 م²'
+            }
+        };
+
+        // Initialize unit details
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const unitId = urlParams.get('id') || '1';
+            const unit = unitData[unitId];
+            
+            if (unit) {
+                loadUnitDetails(unit);
+                setupImageGallery();
+                setupActionButtons();
+            }
+        });
+
+        function loadUnitDetails(unit) {
+            const currentLang = document.body.getAttribute('lang') || 'ar';
+            
+            document.getElementById('unit-code').textContent = unit.code;
+            document.getElementById('unit-title').textContent = unit.title[currentLang];
+            document.getElementById('unit-location').textContent = unit.location[currentLang];
+            document.getElementById('unit-price').textContent = unit.price;
+            document.getElementById('finishing-type').textContent = unit.finishing;
+            document.getElementById('location-type').textContent = unit.locationType;
+            document.getElementById('unit-area').textContent = unit.area;
+            
+            const featuresList = document.getElementById('features-list');
+            featuresList.innerHTML = '';
+            unit.features.forEach(feature => {
+                const span = document.createElement('span');
+                span.className = 'feature-item';
+                span.textContent = feature;
+                featuresList.appendChild(span);
+            });
+        }
+
+        function setupImageGallery() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            const mainImage = document.getElementById('main-image');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const zoomBtn = document.getElementById('zoom-btn');
+            const zoomModal = document.getElementById('zoom-modal');
+            const closeZoom = document.getElementById('close-zoom');
+            const zoomedImage = document.getElementById('zoomed-image');
+            
+            let currentImageIndex = 0;
+            const images = Array.from(thumbnails).map(thumb => thumb.dataset.image);
+            
+            // Thumbnail click
+            thumbnails.forEach((thumb, index) => {
+                thumb.addEventListener('click', () => {
+                    currentImageIndex = index;
+                    updateMainImage();
+                    updateThumbnailSelection();
+                });
+            });
+            
+            // Previous button
+            prevBtn.addEventListener('click', () => {
+                currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+                updateMainImage();
+                updateThumbnailSelection();
+            });
+            
+            // Next button
+            nextBtn.addEventListener('click', () => {
+                currentImageIndex = (currentImageIndex + 1) % images.length;
+                updateMainImage();
+                updateThumbnailSelection();
+            });
+            
+            // Zoom functionality
+            zoomBtn.addEventListener('click', () => {
+                zoomedImage.src = mainImage.src;
+                zoomModal.style.display = 'flex';
+            });
+            
+            closeZoom.addEventListener('click', () => {
+                zoomModal.style.display = 'none';
+            });
+            
+            zoomModal.addEventListener('click', (e) => {
+                if (e.target === zoomModal) {
+                    zoomModal.style.display = 'none';
+                }
+            });
+            
+            function updateMainImage() {
+                mainImage.src = images[currentImageIndex];
+            }
+            
+            function updateThumbnailSelection() {
+                thumbnails.forEach((thumb, index) => {
+                    thumb.classList.toggle('active', index === currentImageIndex);
+                });
+            }
+        }
+
+        function setupActionButtons() {
+            const whatsappBtn = document.getElementById('whatsapp-btn');
+            const contactBtn = document.getElementById('contact-btn');
+            
+            whatsappBtn.addEventListener('click', () => {
+                const unitCode = document.getElementById('unit-code').textContent;
+                const message = `مرحباً، أريد طلب معاينة للوحدة ${unitCode}`;
+                const whatsappUrl = `https://wa.me/201234567890?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            });
+            
+            contactBtn.addEventListener('click', () => {
+                window.location.href = 'tel:+201234567890';
+            });
+        }
+    </script>
+</body>
+</html>
+
+

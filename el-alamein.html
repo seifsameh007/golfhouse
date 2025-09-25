@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العلمين - Golf House</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title" data-ar="العلمين - الوحدات المتاحة" data-en="El Alamein - Available Units">العلمين - الوحدات المتاحة</h1>
+                <p class="page-subtitle" data-ar="برجين العلمين - عقارات النخبة" data-en="El Alamein Towers - Elite Properties">برجين العلمين - عقارات النخبة</p>
+            </div>
+        </section>
+
+        <!-- Property Type Selection -->
+        <section class="property-type-section">
+            <div class="container">
+                <div class="property-type-cards">
+                    <div class="property-type-card active" data-type="sale">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h3 data-ar="شراء" data-en="Buy">شراء</h3>
+                    </div>
+                    <div class="property-type-card" data-type="rent">
+                        <i class="fas fa-key"></i>
+                        <h3 data-ar="إيجار" data-en="Rent">إيجار</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <div class="container">
+                <div class="filter-section">
+                    <h3 data-ar="فلترة الوحدات" data-en="Filter Units">فلترة الوحدات</h3>
+                    <div class="filter-grid">
+                        <div class="filter-group">
+                            <label class="filter-label" data-ar="نوع التشطيب" data-en="Finishing Type">نوع التشطيب</label>
+                            <select class="filter-select" id="finishing-filter">
+                                <option value="" data-ar="جميع الأنواع" data-en="All Types">جميع الأنواع</option>
+                                <option value="محارة" data-ar="محارة" data-en="Plaster">محارة</option>
+                                <option value="عادي" data-ar="عادي" data-en="Normal">عادي</option>
+                                <option value="لوكس" data-ar="لوكس" data-en="Lux">لوكس</option>
+                                <option value="سوبر لوكس" data-ar="سوبر لوكس" data-en="Super Lux">سوبر لوكس</option>
+                                <option value="وزاري" data-ar="وزاري" data-en="Ministerial">وزاري</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label class="filter-label" data-ar="الموقع" data-en="Location">الموقع</label>
+                            <select class="filter-select" id="location-filter">
+                                <option value="" data-ar="جميع المواقع" data-en="All Locations">جميع المواقع</option>
+                                <option value="مشاية" data-ar="مشاية" data-en="Walking">مشاية</option>
+                                <option value="جاردنز" data-ar="جاردنز" data-en="Gardens">جاردنز</option>
+                                <option value="داخلية" data-ar="داخلية" data-en="Internal">داخلية</option>
+                                <option value="Vip" data-ar="VIP" data-en="VIP">VIP</option>
+                                <option value="Walk" data-ar="Walk" data-en="Walk">Walk</option>
+                                <option value="Cruise" data-ar="Cruise" data-en="Cruise">Cruise</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label class="filter-label" data-ar="الإضافات" data-en="Features">الإضافات</label>
+                            <select class="filter-select" id="features-filter">
+                                <option value="" data-ar="جميع الإضافات" data-en="All Features">جميع الإضافات</option>
+                                <option value="انترنت" data-ar="انترنت" data-en="Internet">انترنت</option>
+                                <option value="منظومة سمارت" data-ar="منظومة سمارت" data-en="Smart System">منظومة سمارت</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label class="filter-label" data-ar="السعر من" data-en="Price From">السعر من</label>
+                            <input type="number" class="filter-input" id="min-price" placeholder="2,000,000" min="0">
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label class="filter-label" data-ar="السعر إلى" data-en="Price To">السعر إلى</label>
+                            <input type="number" class="filter-input" id="max-price" placeholder="5,000,000" min="0">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Units Grid -->
+        <section class="units-section">
+            <div class="container">
+                <div class="units-grid" id="units-grid">
+                    <!-- Unit 1 -->
+                    <div class="unit-card" data-unit-id="1" data-finishing="سوبر لوكس" data-location="مشاية" data-features="انترنت,منظومة سمارت" data-price="3500000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="شقة 3 غرف - برج A" data-en="3 Bedroom Apartment - Tower A">شقة 3 غرف - برج A</h3>
+                            <p class="unit-location" data-ar="مشاية - برجين العلمين" data-en="Walking - El Alamein Towers">مشاية - برجين العلمين</p>
+                            <div class="unit-price">3,500,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">سوبر لوكس</span>
+                                <span class="feature-tag">مشاية</span>
+                                <span class="feature-tag">انترنت</span>
+                                <span class="feature-tag">منظومة سمارت</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unit 2 -->
+                    <div class="unit-card" data-unit-id="2" data-finishing="لوكس" data-location="جاردنز" data-features="انترنت" data-price="2800000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="شقة 2 غرف - برج B" data-en="2 Bedroom Apartment - Tower B">شقة 2 غرف - برج B</h3>
+                            <p class="unit-location" data-ar="جاردنز - برجين العلمين" data-en="Gardens - El Alamein Towers">جاردنز - برجين العلمين</p>
+                            <div class="unit-price">2,800,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">لوكس</span>
+                                <span class="feature-tag">جاردنز</span>
+                                <span class="feature-tag">انترنت</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unit 3 -->
+                    <div class="unit-card" data-unit-id="3" data-finishing="سوبر لوكس" data-location="Vip" data-features="منظومة سمارت" data-price="4200000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="بنتهاوس - برج A" data-en="Penthouse - Tower A">بنتهاوس - برج A</h3>
+                            <p class="unit-location" data-ar="VIP - برجين العلمين" data-en="VIP - El Alamein Towers">VIP - برجين العلمين</p>
+                            <div class="unit-price">4,200,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">سوبر لوكس</span>
+                                <span class="feature-tag">VIP</span>
+                                <span class="feature-tag">منظومة سمارت</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unit 4 -->
+                    <div class="unit-card" data-unit-id="4" data-finishing="عادي" data-location="داخلية" data-features="" data-price="2200000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="شقة 1 غرفة - برج B" data-en="1 Bedroom Apartment - Tower B">شقة 1 غرفة - برج B</h3>
+                            <p class="unit-location" data-ar="داخلية - برجين العلمين" data-en="Internal - El Alamein Towers">داخلية - برجين العلمين</p>
+                            <div class="unit-price">2,200,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">عادي</span>
+                                <span class="feature-tag">داخلية</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unit 5 -->
+                    <div class="unit-card" data-unit-id="5" data-finishing="وزاري" data-location="Walk" data-features="انترنت,منظومة سمارت" data-price="4800000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="شقة 4 غرف - برج A" data-en="4 Bedroom Apartment - Tower A">شقة 4 غرف - برج A</h3>
+                            <p class="unit-location" data-ar="Walk - برجين العلمين" data-en="Walk - El Alamein Towers">Walk - برجين العلمين</p>
+                            <div class="unit-price">4,800,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">وزاري</span>
+                                <span class="feature-tag">Walk</span>
+                                <span class="feature-tag">انترنت</span>
+                                <span class="feature-tag">منظومة سمارت</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Unit 6 -->
+                    <div class="unit-card" data-unit-id="6" data-finishing="محارة" data-location="Cruise" data-features="انترنت" data-price="1900000">
+                        <div class="unit-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="unit-info">
+                            <h3 class="unit-title" data-ar="استوديو - برج B" data-en="Studio - Tower B">استوديو - برج B</h3>
+                            <p class="unit-location" data-ar="Cruise - برجين العلمين" data-en="Cruise - El Alamein Towers">Cruise - برجين العلمين</p>
+                            <div class="unit-price">1,900,000 ج.م</div>
+                            <div class="unit-features">
+                                <span class="feature-tag">محارة</span>
+                                <span class="feature-tag">Cruise</span>
+                                <span class="feature-tag">انترنت</span>
+                            </div>
+                            <div class="unit-actions">
+                                <button class="btn-secondary" data-ar="عرض التفاصيل" data-en="View Details">عرض التفاصيل</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Property type selection
+        document.addEventListener('DOMContentLoaded', function() {
+            const propertyTypeCards = document.querySelectorAll('.property-type-card');
+            
+            propertyTypeCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    propertyTypeCards.forEach(c => c.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const type = this.dataset.type;
+                    // Here you can add logic to filter units by type (sale/rent)
+                    console.log('Selected property type:', type);
+                });
+            });
+
+            // Unit card click handlers
+            const unitCards = document.querySelectorAll('.unit-card');
+            unitCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const unitId = this.dataset.unitId;
+                    showLoadingScreen();
+                    setTimeout(() => {
+                        window.location.href = `unit-details.html?id=${unitId}`;
+                    }, 500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+

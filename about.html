@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عننا - Golf House</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link active" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title" data-ar="عننا" data-en="About Us">عننا</h1>
+                <p class="page-subtitle" data-ar="رؤيتنا ورسالتنا في عالم العقارات" data-en="Our vision and mission in the real estate world">رؤيتنا ورسالتنا في عالم العقارات</p>
+            </div>
+        </section>
+
+        <!-- About Content -->
+        <section class="about-content">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 data-ar="من نحن؟" data-en="Who Are We?">من نحن؟</h2>
+                        <p data-ar="Golf House هي شركة عقارية رائدة متخصصة في تقديم أفضل الخدمات العقارية في مصر. نحن نؤمن بأن كل عميل يستحق الحصول على العقار المثالي الذي يحلم به." data-en="Golf House is a leading real estate company specialized in providing the best real estate services in Egypt. We believe that every client deserves to get the perfect property they dream of.">Golf House هي شركة عقارية رائدة متخصصة في تقديم أفضل الخدمات العقارية في مصر. نحن نؤمن بأن كل عميل يستحق الحصول على العقار المثالي الذي يحلم به.</p>
+                        
+                        <h3 data-ar="رؤيتنا" data-en="Our Vision">رؤيتنا</h3>
+                        <p data-ar="أن نكون الوجهة الأولى في مصر للعقارات الفاخرة والخدمات المتميزة" data-en="To be the first destination in Egypt for luxury real estate and distinguished services">أن نكون الوجهة الأولى في مصر للعقارات الفاخرة والخدمات المتميزة</p>
+                        
+                        <h3 data-ar="رسالتنا" data-en="Our Mission">رسالتنا</h3>
+                        <p data-ar="تقديم حلول عقارية مبتكرة وخدمات متميزة تلبي احتياجات عملائنا وتتجاوز توقعاتهم" data-en="Providing innovative real estate solutions and distinguished services that meet our clients' needs and exceed their expectations">تقديم حلول عقارية مبتكرة وخدمات متميزة تلبي احتياجات عملائنا وتتجاوز توقعاتهم</p>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label" data-ar="عميل راضي" data-en="Satisfied Clients">عميل راضي</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">1000+</div>
+                            <div class="stat-label" data-ar="عقار مباع" data-en="Properties Sold">عقار مباع</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label" data-ar="دعم فني" data-en="Technical Support">دعم فني</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section">
+            <div class="container">
+                <h2 class="section-title" data-ar="قيمنا" data-en="Our Values">قيمنا</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 data-ar="الثقة" data-en="Trust">الثقة</h3>
+                        <p data-ar="نحن نؤمن بالشفافية والصدق في جميع تعاملاتنا" data-en="We believe in transparency and honesty in all our dealings">نحن نؤمن بالشفافية والصدق في جميع تعاملاتنا</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 data-ar="الجودة" data-en="Quality">الجودة</h3>
+                        <p data-ar="نسعى دائماً لتقديم أعلى مستويات الجودة في خدماتنا" data-en="We always strive to provide the highest quality in our services">نسعى دائماً لتقديم أعلى مستويات الجودة في خدماتنا</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 data-ar="العميل أولاً" data-en="Customer First">العميل أولاً</h3>
+                        <p data-ar="احتياجات عملائنا هي أولويتنا القصوى" data-en="Our clients' needs are our top priority">احتياجات عملائنا هي أولويتنا القصوى</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 data-ar="الابتكار" data-en="Innovation">الابتكار</h3>
+                        <p data-ar="نستخدم أحدث التقنيات لتحسين تجربة عملائنا" data-en="We use the latest technologies to improve our clients' experience">نستخدم أحدث التقنيات لتحسين تجربة عملائنا</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

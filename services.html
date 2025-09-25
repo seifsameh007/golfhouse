@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدماتنا - Golf House</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link active" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title" data-ar="خدماتنا" data-en="Our Services">خدماتنا</h1>
+                <p class="page-subtitle" data-ar="نقدم مجموعة شاملة من الخدمات العقارية" data-en="We provide a comprehensive range of real estate services">نقدم مجموعة شاملة من الخدمات العقارية</p>
+            </div>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="services-section">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3 data-ar="البحث عن العقارات" data-en="Property Search">البحث عن العقارات</h3>
+                        <p data-ar="نساعدك في العثور على العقار المناسب لاحتياجاتك" data-en="We help you find the right property for your needs">نساعدك في العثور على العقار المناسب لاحتياجاتك</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 data-ar="المعاينة المجانية" data-en="Free Viewing">المعاينة المجانية</h3>
+                        <p data-ar="معاينة مجانية للوحدات قبل اتخاذ القرار" data-en="Free viewing of units before making a decision">معاينة مجانية للوحدات قبل اتخاذ القرار</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3 data-ar="تخليص الأوراق" data-en="Paperwork Processing">تخليص الأوراق</h3>
+                        <p data-ar="نقوم بتخليص جميع الأوراق والمستندات المطلوبة" data-en="We handle all required paperwork and documents">نقوم بتخليص جميع الأوراق والمستندات المطلوبة</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 data-ar="الاستشارات العقارية" data-en="Real Estate Consultations">الاستشارات العقارية</h3>
+                        <p data-ar="استشارات متخصصة في مجال العقارات" data-en="Specialized consultations in real estate">استشارات متخصصة في مجال العقارات</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3 data-ar="حساب التمويل" data-en="Financing Calculation">حساب التمويل</h3>
+                        <p data-ar="حساب أقساط التمويل والدفعات" data-en="Calculate financing installments and payments">حساب أقساط التمويل والدفعات</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 data-ar="الدعم الفني" data-en="Technical Support">الدعم الفني</h3>
+                        <p data-ar="دعم فني متواصل لجميع عملائنا" data-en="Continuous technical support for all our clients">دعم فني متواصل لجميع عملائنا</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <h2 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+                    <p data-ar="نحن هنا لمساعدتك في كل خطوة" data-en="We are here to help you every step of the way">نحن هنا لمساعدتك في كل خطوة</p>
+                    <div class="contact-buttons">
+                        <a href="tel:+201234567890" class="contact-btn">
+                            <i class="fas fa-phone"></i>
+                            <span data-ar="اتصل بنا" data-en="Call Us">اتصل بنا</span>
+                        </a>
+                        <a href="https://wa.me/201234567890" class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوحدات - Golf House</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-container">
+            <div class="loading-house">
+                <div class="house-base"></div>
+                <div class="house-roof"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="loading-circle"></div>
+            <p class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span class="logo-text" data-ar="Golf House" data-en="Golf House">Golf House</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="units.html" class="nav-link active" data-ar="الوحدات" data-en="Units">الوحدات</a>
+                <a href="owners.html" class="nav-link" data-ar="قسم الملاك" data-en="Owners">قسم الملاك</a>
+                <a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+                <a href="about.html" class="nav-link" data-ar="عننا" data-en="About">عننا</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="lang-toggle">
+                    <span data-ar="EN" data-en="AR">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title" data-ar="الوحدات المتاحة" data-en="Available Units">الوحدات المتاحة</h1>
+                <p class="page-subtitle" data-ar="اختر المحافظة التي تفضلها" data-en="Choose your preferred governorate">اختر المحافظة التي تفضلها</p>
+            </div>
+        </section>
+
+        <!-- Governorates Grid -->
+        <section class="governorates-section">
+            <div class="container">
+                <div class="governorates-grid">
+                    <!-- El Alamein - Available -->
+                    <div class="governorate-card available" onclick="goToGovernorate('el-alamein')">
+                        <div class="governorate-image">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 data-ar="العلمين" data-en="El Alamein">العلمين</h3>
+                        <p data-ar="برجين العلمين" data-en="El Alamein Towers">برجين العلمين</p>
+                    </div>
+
+                    <!-- Alexandria - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3 data-ar="الأسكندرية" data-en="Alexandria">الأسكندرية</h3>
+                        <p data-ar="بحر وقلعة" data-en="Sea and Castle">بحر وقلعة</p>
+                    </div>
+
+                    <!-- Cairo - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <h3 data-ar="القاهرة" data-en="Cairo">القاهرة</h3>
+                        <p data-ar="برج القاهرة" data-en="Cairo Tower">برج القاهرة</p>
+                    </div>
+
+                    <!-- Giza - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3 data-ar="الجيزة" data-en="Giza">الجيزة</h3>
+                        <p data-ar="أهرامات الجيزة" data-en="Giza Pyramids">أهرامات الجيزة</p>
+                    </div>
+
+                    <!-- Beheira - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 data-ar="البحيرة" data-en="Beheira">البحيرة</h3>
+                        <p data-ar="الأراضي الزراعية" data-en="Agricultural Lands">الأراضي الزراعية</p>
+                    </div>
+
+                    <!-- Matrouh - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3 data-ar="مطروح" data-en="Matrouh">مطروح</h3>
+                        <p data-ar="شواطئ مطروح" data-en="Matrouh Beaches">شواطئ مطروح</p>
+                    </div>
+
+                    <!-- Gharbia - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3 data-ar="الغربية" data-en="Gharbia">الغربية</h3>
+                        <p data-ar="المنطقة الصناعية" data-en="Industrial Area">المنطقة الصناعية</p>
+                    </div>
+
+                    <!-- Sharm El Sheikh - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <h3 data-ar="شرم الشيخ" data-en="Sharm El Sheikh">شرم الشيخ</h3>
+                        <p data-ar="الغوص والمرجان" data-en="Diving and Coral">الغوص والمرجان</p>
+                    </div>
+
+                    <!-- Hurghada - Coming Soon -->
+                    <div class="governorate-card coming-soon">
+                        <div class="governorate-image">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3 data-ar="الغردقة" data-en="Hurghada">الغردقة</h3>
+                        <p data-ar="الشمس والرمال" data-en="Sun and Sand">الشمس والرمال</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        function goToGovernorate(governorate) {
+            if (governorate === 'el-alamein') {
+                showLoadingScreen();
+                setTimeout(() => {
+                    window.location.href = 'el-alamein.html';
+                }, 500);
+            }
+        }
+    </script>
+</body>
+</html>
+
+
